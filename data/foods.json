@@ -1,0 +1,1219 @@
+{
+  "note": "All nutrition values are approximate estimates per serving, based on USDA FoodData Central and Indian food composition references (IFCT). Values for cooked foods include cooking oil where listed. Actual values vary by brand, recipe and portion.",
+  "foods": [
+    {
+      "id": "boiled-eggs",
+      "name": "Boiled Eggs",
+      "emoji": "🥚",
+      "price": 50,
+      "image": "/static/img/foods/boiled-eggs.jpg",
+      "category": "Breakfast",
+      "serving": "3 whole eggs (about 150 g)",
+      "veg": false,
+      "budget": true,
+      "allergens": [
+        "Egg"
+      ],
+      "warnings": "Cook eggs fully. Avoid raw or runny eggs if your immune system is weak.",
+      "kcal": 216,
+      "protein": 19,
+      "carbs": 1.5,
+      "fat": 15,
+      "sat": 4.6,
+      "fibre": 0,
+      "sugar": 0.6,
+      "micros": {
+        "Vitamin B12": "1.6 mcg",
+        "Vitamin D": "2.8 mcg",
+        "Choline": "440 mg",
+        "Selenium": "46 mcg"
+      },
+      "ingredients": [
+        "Eggs - 2 to 3",
+        "Black pepper - a pinch",
+        "Salt - a pinch"
+      ],
+      "prep": [
+        "Place eggs in a pot and cover with cold water.",
+        "Boil for 8-10 minutes, then cool in cold water.",
+        "Peel, season with salt and pepper and serve."
+      ],
+      "benefits": [
+        "Complete, high-quality protein",
+        "Rich in B12, vitamin D and choline",
+        "Zero added sugar"
+      ],
+      "bestTime": "Breakfast or snack"
+    },
+    {
+      "id": "oatmeal",
+      "name": "Oatmeal with Milk, Banana & Nuts",
+      "emoji": "🥣",
+      "price": 120,
+      "image": "/static/img/foods/oatmeal.jpg",
+      "category": "Breakfast",
+      "serving": "1 bowl (oats 50 g, milk 250 ml, banana, almonds, dates)",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Milk",
+        "Nuts"
+      ],
+      "warnings": "Natural sugars come from banana and dates.",
+      "kcal": 523,
+      "protein": 19,
+      "carbs": 83,
+      "fat": 15,
+      "sat": 5.2,
+      "fibre": 8.5,
+      "sugar": 40,
+      "micros": {
+        "Calcium": "350 mg",
+        "Iron": "3.4 mg",
+        "Magnesium": "115 mg",
+        "Potassium": "880 mg"
+      },
+      "ingredients": [
+        "Rolled oats - 50 g",
+        "Milk - 250 ml",
+        "Banana - 1 medium (100 g)",
+        "Almonds - 5 pieces",
+        "Dates - 3 pieces",
+        "Optional toppings: honey, peanut butter, chia/flax/pumpkin seeds, cocoa powder, dark chocolate, walnuts, raisins, blueberries, strawberries"
+      ],
+      "prep": [
+        "Cook oats in milk on low heat for 4-5 minutes, stirring often.",
+        "Slice the banana and chop the almonds and dates.",
+        "Top the oatmeal with fruit and nuts. Add optional toppings if you like."
+      ],
+      "benefits": [
+        "Slow carbs and fibre keep you full",
+        "Good source of calcium and potassium",
+        "Sets up steady energy for the morning"
+      ],
+      "bestTime": "Breakfast"
+    },
+    {
+      "id": "pb-banana-toast",
+      "name": "Peanut Butter Banana Toast",
+      "emoji": "🍞",
+      "price": 90,
+      "image": "/static/img/foods/pb-banana-toast.jpg",
+      "category": "Breakfast",
+      "serving": "2 slices whole wheat bread + 1 tbsp peanut butter + 1 banana",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Wheat/Gluten",
+        "Peanuts"
+      ],
+      "warnings": "Peanut butter is calorie-dense; keep to 1-2 tbsp.",
+      "kcal": 367,
+      "protein": 14,
+      "carbs": 58,
+      "fat": 12,
+      "sat": 2.3,
+      "fibre": 8,
+      "sugar": 16,
+      "micros": {
+        "Potassium": "620 mg",
+        "Magnesium": "95 mg",
+        "Vitamin E": "3 mg",
+        "Iron": "2.6 mg"
+      },
+      "ingredients": [
+        "Whole wheat bread - 2 slices",
+        "Peanut butter - 1 tbsp (16 g)",
+        "Banana - 1 medium, sliced",
+        "Optional: chia seeds - 1 tsp"
+      ],
+      "prep": [
+        "Toast the bread until golden.",
+        "Spread peanut butter evenly on both slices.",
+        "Add banana slices and a sprinkle of chia seeds."
+      ],
+      "benefits": [
+        "Quick breakfast under 5 minutes",
+        "Healthy fats and potassium",
+        "Good pre-workout option"
+      ],
+      "bestTime": "Breakfast or pre-workout snack"
+    },
+    {
+      "id": "vegetable-omelette",
+      "name": "Vegetable Omelette",
+      "emoji": "🍳",
+      "price": 80,
+      "image": "/static/img/foods/vegetable-omelette.jpg",
+      "category": "Breakfast",
+      "serving": "2-egg omelette with 1 tsp cooking oil",
+      "veg": false,
+      "budget": true,
+      "allergens": [
+        "Egg"
+      ],
+      "warnings": "Contains cooking oil.",
+      "kcal": 220,
+      "protein": 14,
+      "carbs": 6,
+      "fat": 15,
+      "sat": 3.8,
+      "fibre": 2.5,
+      "sugar": 3.5,
+      "micros": {
+        "Vitamin A": "520 mcg",
+        "Vitamin B12": "1.1 mcg",
+        "Vitamin C": "28 mg",
+        "Iron": "2.4 mg",
+        "Folate": "70 mcg"
+      },
+      "ingredients": [
+        "Eggs - 2",
+        "Onion - 30 g, chopped",
+        "Tomato - 50 g, chopped",
+        "Capsicum - 30 g, chopped",
+        "Spinach - 30 g",
+        "Black pepper and salt - to taste",
+        "Cooking oil - 1 tsp"
+      ],
+      "prep": [
+        "Whisk the eggs with salt and pepper.",
+        "Saute onion, capsicum and tomato for 2 minutes in oil.",
+        "Add spinach, then pour in the eggs and cook on low heat.",
+        "Fold and serve hot."
+      ],
+      "benefits": [
+        "Protein plus a serving of vegetables",
+        "Good source of vitamins A and C",
+        "Keeps you full till lunch"
+      ],
+      "bestTime": "Breakfast"
+    },
+    {
+      "id": "idli-sambar",
+      "name": "Idli with Sambar",
+      "emoji": "🍛",
+      "price": 90,
+      "image": "/static/img/foods/idli-sambar.jpg",
+      "category": "Breakfast",
+      "serving": "3 idlis + 1 bowl sambar (200 ml)",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Lentils"
+      ],
+      "warnings": "Fermented food; may not suit people with histamine sensitivity.",
+      "kcal": 340,
+      "protein": 13,
+      "carbs": 63,
+      "fat": 4,
+      "sat": 0.7,
+      "fibre": 7,
+      "sugar": 4,
+      "micros": {
+        "Iron": "3.1 mg",
+        "Potassium": "520 mg",
+        "Folate": "95 mcg",
+        "Calcium": "110 mg"
+      },
+      "ingredients": [
+        "Idli - 3 pieces",
+        "Toor dal sambar - 200 ml with vegetables",
+        "Optional: coconut chutney - 1 tbsp"
+      ],
+      "prep": [
+        "Steam the idlis until soft.",
+        "Simmer cooked toor dal with vegetables, sambar powder and tamarind.",
+        "Serve hot idlis with the sambar."
+      ],
+      "benefits": [
+        "Light on the stomach",
+        "Good carbs and fibre",
+        "Vegetable and dal add protein"
+      ],
+      "bestTime": "Breakfast"
+    },
+    {
+      "id": "chicken-rice-bowl",
+      "name": "Chicken Rice Bowl",
+      "emoji": "🍗",
+      "price": 260,
+      "image": "/static/img/foods/chicken-rice-bowl.jpg",
+      "category": "Lunch",
+      "serving": "1 bowl (rice 200 g cooked, chicken 120 g, vegetables, curd, 1 tsp oil)",
+      "veg": false,
+      "budget": false,
+      "allergens": [
+        "Milk (curd)"
+      ],
+      "warnings": "Contains cooking oil and curd.",
+      "kcal": 594,
+      "protein": 47,
+      "carbs": 65,
+      "fat": 12,
+      "sat": 3.9,
+      "fibre": 5,
+      "sugar": 6,
+      "micros": {
+        "Vitamin B6": "1.2 mg",
+        "Iron": "3.2 mg",
+        "Zinc": "3.1 mg",
+        "Calcium": "150 mg"
+      },
+      "ingredients": [
+        "Cooked rice - 200 g",
+        "Grilled chicken breast - 120 g",
+        "Mixed vegetables - 100 g",
+        "Curd - 100 g",
+        "Spices, 1 tsp oil"
+      ],
+      "prep": [
+        "Grill or pan-cook the chicken with spices and little oil.",
+        "Saute the vegetables lightly.",
+        "Serve rice with chicken, vegetables and a side of curd."
+      ],
+      "benefits": [
+        "High protein lunch for muscle repair",
+        "Balanced carbs for afternoon energy",
+        "Curd adds calcium and gut-friendly bacteria"
+      ],
+      "bestTime": "Lunch"
+    },
+    {
+      "id": "paneer-rice-bowl",
+      "name": "Paneer Rice Bowl",
+      "emoji": "🍚",
+      "price": 220,
+      "image": "/static/img/foods/paneer-rice-bowl.jpg",
+      "category": "Lunch",
+      "serving": "1 bowl (rice 200 g cooked, paneer 75 g, vegetables, curd)",
+      "veg": true,
+      "budget": false,
+      "allergens": [
+        "Milk"
+      ],
+      "warnings": "Contains dairy. Paneer is higher in fat.",
+      "kcal": 585,
+      "protein": 29,
+      "carbs": 66,
+      "fat": 19,
+      "sat": 9.5,
+      "fibre": 5,
+      "sugar": 6,
+      "micros": {
+        "Calcium": "380 mg",
+        "Iron": "2 mg",
+        "Vitamin B12": "1.2 mcg",
+        "Potassium": "560 mg"
+      },
+      "ingredients": [
+        "Cooked rice - 200 g",
+        "Paneer - 75 g",
+        "Mixed vegetables - 100 g",
+        "Curd - 100 g",
+        "Spices, 1 tsp oil"
+      ],
+      "prep": [
+        "Pan-fry paneer cubes lightly with spices.",
+        "Saute the vegetables.",
+        "Serve with rice and curd."
+      ],
+      "benefits": [
+        "Vegetarian protein source",
+        "Rich in calcium",
+        "Filling balanced meal"
+      ],
+      "bestTime": "Lunch"
+    },
+    {
+      "id": "dal-rice",
+      "name": "Dal Rice with Vegetables",
+      "emoji": "🍛",
+      "price": 140,
+      "image": "/static/img/foods/dal-rice.jpg",
+      "category": "Lunch",
+      "serving": "1 plate (rice 200 g cooked, dal 150 g cooked, vegetables, optional 1 tsp ghee)",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Lentils"
+      ],
+      "warnings": "",
+      "kcal": 514,
+      "protein": 17,
+      "carbs": 85,
+      "fat": 5.5,
+      "sat": 1.8,
+      "fibre": 10,
+      "sugar": 5,
+      "micros": {
+        "Iron": "4.2 mg",
+        "Folate": "140 mcg",
+        "Potassium": "740 mg",
+        "Magnesium": "95 mg"
+      },
+      "ingredients": [
+        "Cooked rice - 200 g",
+        "Toor or moong dal - 150 g cooked",
+        "Mixed vegetables - 100 g",
+        "Optional: ghee - 1 tsp",
+        "Turmeric, cumin, salt"
+      ],
+      "prep": [
+        "Pressure-cook the dal with turmeric and water until soft.",
+        "Temper cumin in ghee or oil and add to the dal.",
+        "Serve with rice and lightly cooked vegetables."
+      ],
+      "benefits": [
+        "High fibre and plant protein",
+        "Budget-friendly daily meal",
+        "Gentle on digestion"
+      ],
+      "bestTime": "Lunch or dinner"
+    },
+    {
+      "id": "grilled-chicken-veg",
+      "name": "Grilled Chicken & Vegetables",
+      "emoji": "🥦",
+      "price": 280,
+      "image": "/static/img/foods/grilled-chicken-veg.jpg",
+      "category": "Dinner",
+      "serving": "1 plate (chicken 150 g, vegetables 250 g, 1 tsp olive oil)",
+      "veg": false,
+      "budget": false,
+      "allergens": [],
+      "warnings": "Contains olive oil.",
+      "kcal": 367,
+      "protein": 51,
+      "carbs": 17,
+      "fat": 12,
+      "sat": 2.8,
+      "fibre": 7,
+      "sugar": 8,
+      "micros": {
+        "Vitamin C": "90 mg",
+        "Vitamin A": "620 mcg",
+        "Iron": "2.6 mg",
+        "Folate": "110 mcg"
+      },
+      "ingredients": [
+        "Chicken breast - 150 g",
+        "Broccoli - 100 g",
+        "Carrot - 60 g",
+        "Beans - 60 g",
+        "Olive oil - 1 tsp",
+        "Spices: pepper, garlic, paprika, salt"
+      ],
+      "prep": [
+        "Season the chicken with spices.",
+        "Grill or pan-cook for 5-6 minutes per side.",
+        "Steam or roast the vegetables with olive oil.",
+        "Serve together."
+      ],
+      "benefits": [
+        "Very high protein, low carb dinner",
+        "Good for fat loss and muscle repair",
+        "Rich in vegetables and fibre"
+      ],
+      "bestTime": "Dinner"
+    },
+    {
+      "id": "paneer-bhurji-chapati",
+      "name": "Paneer Bhurji with Chapati",
+      "emoji": "🫓",
+      "price": 180,
+      "image": "/static/img/foods/paneer-bhurji-chapati.jpg",
+      "category": "Dinner",
+      "serving": "1 plate (paneer 80 g, 2 chapati, vegetables, 1 tsp oil)",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Milk",
+        "Wheat/Gluten"
+      ],
+      "warnings": "Contains dairy and gluten.",
+      "kcal": 547,
+      "protein": 24,
+      "carbs": 54,
+      "fat": 23,
+      "sat": 9.8,
+      "fibre": 8,
+      "sugar": 6,
+      "micros": {
+        "Calcium": "320 mg",
+        "Iron": "2.8 mg",
+        "Vitamin A": "260 mcg",
+        "Vitamin C": "24 mg"
+      },
+      "ingredients": [
+        "Paneer - 80 g, crumbled",
+        "Onion, tomato, capsicum - 100 g total",
+        "Whole wheat chapati - 2",
+        "1 tsp oil, turmeric, cumin, salt"
+      ],
+      "prep": [
+        "Saute onion, tomato and capsicum in oil with spices.",
+        "Add crumbled paneer and cook for 2-3 minutes.",
+        "Serve hot with chapati."
+      ],
+      "benefits": [
+        "Comforting vegetarian dinner",
+        "Good protein from paneer",
+        "Whole wheat chapati adds fibre"
+      ],
+      "bestTime": "Dinner"
+    },
+    {
+      "id": "roasted-peanuts",
+      "name": "Roasted Peanuts",
+      "emoji": "🥜",
+      "price": 40,
+      "image": "/static/img/foods/roasted-peanuts.jpg",
+      "category": "Snacks",
+      "serving": "30 g (one handful)",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Peanuts"
+      ],
+      "warnings": "High in calories; keep to one handful.",
+      "kcal": 170,
+      "protein": 7.7,
+      "carbs": 6,
+      "fat": 14,
+      "sat": 2,
+      "fibre": 2.5,
+      "sugar": 1.3,
+      "micros": {
+        "Magnesium": "50 mg",
+        "Vitamin E": "2.5 mg",
+        "Niacin": "3.6 mg"
+      },
+      "ingredients": [
+        "Roasted peanuts - 30 g",
+        "Optional: a pinch of salt or chaat masala"
+      ],
+      "prep": [
+        "Dry-roast peanuts on low heat or use plain roasted peanuts.",
+        "Cool and season lightly."
+      ],
+      "benefits": [
+        "Protein and healthy fats",
+        "Budget-friendly snack"
+      ],
+      "bestTime": "Evening snack"
+    },
+    {
+      "id": "roasted-chickpeas",
+      "name": "Roasted Chickpeas",
+      "emoji": "🫘",
+      "price": 35,
+      "image": "/static/img/foods/roasted-chickpeas.jpg",
+      "category": "Snacks",
+      "serving": "40 g",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 150,
+      "protein": 8,
+      "carbs": 24,
+      "fat": 3,
+      "sat": 0.4,
+      "fibre": 6,
+      "sugar": 3,
+      "micros": {
+        "Iron": "2.4 mg",
+        "Folate": "80 mcg"
+      },
+      "ingredients": [
+        "Roasted chana - 40 g"
+      ],
+      "prep": [
+        "Eat as is, or toss with lemon, onion and chaat masala."
+      ],
+      "benefits": [
+        "High fibre and plant protein",
+        "Crunchy low-fat snack"
+      ],
+      "bestTime": "Evening snack"
+    },
+    {
+      "id": "greek-yogurt",
+      "name": "Greek Yogurt (Plain)",
+      "emoji": "🥛",
+      "price": 110,
+      "image": "/static/img/foods/greek-yogurt.jpg",
+      "category": "Snacks",
+      "serving": "150 g bowl",
+      "veg": true,
+      "budget": false,
+      "allergens": [
+        "Milk"
+      ],
+      "warnings": "",
+      "kcal": 146,
+      "protein": 13.5,
+      "carbs": 5.7,
+      "fat": 7.5,
+      "sat": 4.5,
+      "fibre": 0,
+      "sugar": 5.7,
+      "micros": {
+        "Calcium": "180 mg",
+        "Vitamin B12": "1 mcg",
+        "Probiotics": "present"
+      },
+      "ingredients": [
+        "Plain Greek yogurt - 150 g",
+        "Optional: berries or a little honey"
+      ],
+      "prep": [
+        "Serve chilled and add fruit if you like."
+      ],
+      "benefits": [
+        "High protein and gut-friendly",
+        "Keeps you full for hours"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "snack-banana",
+      "name": "Banana",
+      "emoji": "🍌",
+      "price": 20,
+      "image": "/static/img/foods/snack-banana.jpg",
+      "category": "Snacks",
+      "serving": "1 medium (118 g)",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 105,
+      "protein": 1.3,
+      "carbs": 27,
+      "fat": 0.4,
+      "sat": 0.1,
+      "fibre": 3.1,
+      "sugar": 14,
+      "micros": {
+        "Potassium": "422 mg",
+        "Vitamin B6": "0.4 mg",
+        "Vitamin C": "10 mg"
+      },
+      "ingredients": [
+        "Banana - 1 medium"
+      ],
+      "prep": [
+        "Peel and eat fresh."
+      ],
+      "benefits": [
+        "Quick natural energy",
+        "Potassium for muscle function"
+      ],
+      "bestTime": "Pre-workout snack"
+    },
+    {
+      "id": "snack-apple",
+      "name": "Apple",
+      "emoji": "🍎",
+      "price": 30,
+      "image": "/static/img/foods/snack-apple.jpg",
+      "category": "Snacks",
+      "serving": "1 medium (180 g)",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 94,
+      "protein": 0.5,
+      "carbs": 25,
+      "fat": 0.3,
+      "sat": 0,
+      "fibre": 4.4,
+      "sugar": 19,
+      "micros": {
+        "Vitamin C": "8 mg",
+        "Fibre": "4.4 g"
+      },
+      "ingredients": [
+        "Apple - 1 medium"
+      ],
+      "prep": [
+        "Wash and eat with the skin."
+      ],
+      "benefits": [
+        "High fibre and filling",
+        "Good for digestion"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "snack-orange",
+      "name": "Orange",
+      "emoji": "🍊",
+      "price": 30,
+      "image": "/static/img/foods/snack-orange.jpg",
+      "category": "Snacks",
+      "serving": "1 medium (140 g)",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 66,
+      "protein": 1.2,
+      "carbs": 16,
+      "fat": 0.2,
+      "sat": 0,
+      "fibre": 3.4,
+      "sugar": 12,
+      "micros": {
+        "Vitamin C": "70 mg",
+        "Folate": "40 mcg"
+      },
+      "ingredients": [
+        "Orange - 1 medium"
+      ],
+      "prep": [
+        "Peel and eat fresh."
+      ],
+      "benefits": [
+        "High in vitamin C",
+        "Hydrating snack"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "pb-toast-snack",
+      "name": "Peanut Butter Toast",
+      "emoji": "🍞",
+      "price": 60,
+      "image": "/static/img/foods/pb-toast-snack.jpg",
+      "category": "Snacks",
+      "serving": "1 slice bread + 1 tbsp peanut butter",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Wheat/Gluten",
+        "Peanuts"
+      ],
+      "warnings": "",
+      "kcal": 169,
+      "protein": 7,
+      "carbs": 19,
+      "fat": 8,
+      "sat": 1.6,
+      "fibre": 3,
+      "sugar": 4,
+      "micros": {
+        "Magnesium": "45 mg",
+        "Vitamin E": "1.6 mg"
+      },
+      "ingredients": [
+        "Whole wheat bread - 1 slice",
+        "Peanut butter - 1 tbsp"
+      ],
+      "prep": [
+        "Toast the bread and spread peanut butter."
+      ],
+      "benefits": [
+        "Protein and healthy fats",
+        "Ready in 2 minutes"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "sprouts-salad",
+      "name": "Sprouts Salad",
+      "emoji": "🥗",
+      "price": 70,
+      "image": "/static/img/foods/sprouts-salad.jpg",
+      "category": "Snacks",
+      "serving": "1 bowl (100 g sprouts + vegetables)",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 95,
+      "protein": 8,
+      "carbs": 15,
+      "fat": 1,
+      "sat": 0.2,
+      "fibre": 4,
+      "sugar": 2,
+      "micros": {
+        "Vitamin C": "24 mg",
+        "Folate": "100 mcg",
+        "Iron": "2 mg"
+      },
+      "ingredients": [
+        "Moong sprouts - 100 g, steamed",
+        "Onion, tomato, cucumber - 50 g",
+        "Lemon juice, chaat masala, salt"
+      ],
+      "prep": [
+        "Steam the sprouts for 2-3 minutes.",
+        "Mix with chopped vegetables, lemon and spices."
+      ],
+      "benefits": [
+        "High fibre and plant protein",
+        "Very low in fat"
+      ],
+      "bestTime": "Evening snack"
+    },
+    {
+      "id": "roasted-makhana",
+      "name": "Roasted Makhana",
+      "emoji": "🍿",
+      "price": 60,
+      "image": "/static/img/foods/roasted-makhana.jpg",
+      "category": "Snacks",
+      "serving": "25 g",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 90,
+      "protein": 2.5,
+      "carbs": 18,
+      "fat": 0.5,
+      "sat": 0.1,
+      "fibre": 1.5,
+      "sugar": 0.2,
+      "micros": {
+        "Calcium": "20 mg",
+        "Magnesium": "55 mg"
+      },
+      "ingredients": [
+        "Makhana (fox nuts) - 25 g",
+        "1/2 tsp ghee or oil",
+        "A pinch of salt"
+      ],
+      "prep": [
+        "Roast makhana in ghee on low heat until crisp.",
+        "Add salt and cool before eating."
+      ],
+      "benefits": [
+        "Light crunchy snack",
+        "Gluten-free"
+      ],
+      "bestTime": "Evening snack"
+    },
+    {
+      "id": "cottage-cheese",
+      "name": "Cottage Cheese (Low-Fat)",
+      "emoji": "🧀",
+      "price": 140,
+      "image": "/static/img/foods/cottage-cheese.jpg",
+      "category": "Snacks",
+      "serving": "100 g",
+      "veg": true,
+      "budget": false,
+      "allergens": [
+        "Milk"
+      ],
+      "warnings": "",
+      "kcal": 98,
+      "protein": 11,
+      "carbs": 3.4,
+      "fat": 4.3,
+      "sat": 2.6,
+      "fibre": 0,
+      "sugar": 2.7,
+      "micros": {
+        "Calcium": "83 mg",
+        "Vitamin B12": "0.5 mcg"
+      },
+      "ingredients": [
+        "Low-fat cottage cheese - 100 g",
+        "Pepper and herbs"
+      ],
+      "prep": [
+        "Serve chilled with pepper and herbs."
+      ],
+      "benefits": [
+        "Low-calorie, high-protein snack",
+        "Good calcium source"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "protein-smoothie",
+      "name": "Protein Smoothie",
+      "emoji": "🥤",
+      "price": 150,
+      "image": "/static/img/foods/protein-smoothie.jpg",
+      "category": "Snacks",
+      "serving": "1 glass (milk 250 ml + banana + 1 scoop protein)",
+      "veg": true,
+      "budget": false,
+      "allergens": [
+        "Milk"
+      ],
+      "warnings": "",
+      "kcal": 344,
+      "protein": 32,
+      "carbs": 32,
+      "fat": 9,
+      "sat": 4,
+      "fibre": 2.5,
+      "sugar": 26,
+      "micros": {
+        "Calcium": "400 mg",
+        "Potassium": "700 mg"
+      },
+      "ingredients": [
+        "Milk - 250 ml",
+        "Banana - 1 medium",
+        "Protein powder - 1 scoop (25 g)",
+        "Optional: ice"
+      ],
+      "prep": [
+        "Blend milk, banana and protein powder until smooth.",
+        "Serve cold."
+      ],
+      "benefits": [
+        "High protein for recovery",
+        "Good post-workout option"
+      ],
+      "bestTime": "Post-workout snack"
+    },
+    {
+      "id": "snack-dates",
+      "name": "Dates",
+      "emoji": "🌴",
+      "price": 45,
+      "image": "/static/img/foods/snack-dates.jpg",
+      "category": "Snacks",
+      "serving": "3 pieces (about 24 g)",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "High in natural sugar; keep portions small.",
+      "kcal": 68,
+      "protein": 0.6,
+      "carbs": 18,
+      "fat": 0.1,
+      "sat": 0,
+      "fibre": 1.9,
+      "sugar": 15.6,
+      "micros": {
+        "Potassium": "160 mg",
+        "Copper": "0.1 mg"
+      },
+      "ingredients": [
+        "Dates - 3 pieces"
+      ],
+      "prep": [
+        "Remove pits and eat as is."
+      ],
+      "benefits": [
+        "Natural quick energy",
+        "Source of iron and potassium"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "mixed-nuts",
+      "name": "Mixed Nuts",
+      "emoji": "🥜",
+      "price": 120,
+      "image": "/static/img/foods/mixed-nuts.jpg",
+      "category": "Snacks",
+      "serving": "25 g small handful",
+      "veg": true,
+      "budget": false,
+      "allergens": [
+        "Nuts"
+      ],
+      "warnings": "Energy-dense; keep to one small handful.",
+      "kcal": 155,
+      "protein": 5,
+      "carbs": 5,
+      "fat": 13,
+      "sat": 2,
+      "fibre": 2,
+      "sugar": 1.2,
+      "micros": {
+        "Magnesium": "70 mg",
+        "Vitamin E": "4 mg"
+      },
+      "ingredients": [
+        "Almonds, cashews, walnuts, pistachios - 25 g total"
+      ],
+      "prep": [
+        "Portion out 25 g and eat slowly."
+      ],
+      "benefits": [
+        "Healthy fats and vitamin E",
+        "Filling snack"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "dark-chocolate",
+      "name": "Dark Chocolate",
+      "emoji": "🍫",
+      "price": 90,
+      "image": "/static/img/foods/dark-chocolate.jpg",
+      "category": "Snacks",
+      "serving": "20 g (70% or more cocoa)",
+      "veg": true,
+      "budget": false,
+      "allergens": [
+        "May contain milk and soy"
+      ],
+      "warnings": "Keep to one small piece. High in fat and calories.",
+      "kcal": 120,
+      "protein": 1.6,
+      "carbs": 9,
+      "fat": 8,
+      "sat": 4.9,
+      "fibre": 2.2,
+      "sugar": 6,
+      "micros": {
+        "Iron": "2.3 mg",
+        "Magnesium": "46 mg"
+      },
+      "ingredients": [
+        "Dark chocolate (70% or more) - 20 g"
+      ],
+      "prep": [
+        "Break off a small piece and enjoy slowly."
+      ],
+      "benefits": [
+        "Antioxidants",
+        "Satisfies sweet cravings in small amounts"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "sweet-potato",
+      "name": "Boiled Sweet Potato",
+      "emoji": "🍠",
+      "price": 40,
+      "image": "/static/img/foods/sweet-potato.jpg",
+      "category": "Snacks",
+      "serving": "150 g",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 130,
+      "protein": 2.4,
+      "carbs": 30,
+      "fat": 0.2,
+      "sat": 0.1,
+      "fibre": 4.5,
+      "sugar": 6,
+      "micros": {
+        "Vitamin A": "960 mcg",
+        "Potassium": "475 mg"
+      },
+      "ingredients": [
+        "Sweet potato - 150 g"
+      ],
+      "prep": [
+        "Boil or steam until soft.",
+        "Eat with the skin for extra fibre."
+      ],
+      "benefits": [
+        "Slow carbs and vitamin A",
+        "Filling, low-fat snack"
+      ],
+      "bestTime": "Snack or pre-workout"
+    },
+    {
+      "id": "corn-salad",
+      "name": "Corn Salad",
+      "emoji": "🌽",
+      "price": 70,
+      "image": "/static/img/foods/corn-salad.jpg",
+      "category": "Snacks",
+      "serving": "1 bowl (150 g corn + vegetables)",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 145,
+      "protein": 4.5,
+      "carbs": 24,
+      "fat": 2.5,
+      "sat": 0.4,
+      "fibre": 3.5,
+      "sugar": 5,
+      "micros": {
+        "Vitamin C": "12 mg",
+        "Lutein": "present"
+      },
+      "ingredients": [
+        "Sweet corn - 150 g boiled",
+        "Onion, tomato, coriander - 40 g",
+        "Lemon juice, pepper, salt"
+      ],
+      "prep": [
+        "Boil the corn and let it cool.",
+        "Mix with chopped vegetables, lemon and spices."
+      ],
+      "benefits": [
+        "Fibre-rich",
+        "Light evening snack"
+      ],
+      "bestTime": "Evening snack"
+    },
+    {
+      "id": "boiled-chana",
+      "name": "Boiled Chana Chaat",
+      "emoji": "🫘",
+      "price": 60,
+      "image": "/static/img/foods/boiled-chana.jpg",
+      "category": "Snacks",
+      "serving": "1 bowl (100 g boiled chickpeas)",
+      "veg": true,
+      "budget": true,
+      "allergens": [],
+      "warnings": "",
+      "kcal": 164,
+      "protein": 8.9,
+      "carbs": 27,
+      "fat": 2.6,
+      "sat": 0.4,
+      "fibre": 7.6,
+      "sugar": 4.8,
+      "micros": {
+        "Iron": "3 mg",
+        "Folate": "170 mcg",
+        "Potassium": "290 mg"
+      },
+      "ingredients": [
+        "Boiled chickpeas - 100 g",
+        "Onion, tomato, lemon, chaat masala"
+      ],
+      "prep": [
+        "Soak overnight and boil until soft.",
+        "Mix with chopped onion, tomato and lemon."
+      ],
+      "benefits": [
+        "High fibre and iron",
+        "Budget-friendly protein snack"
+      ],
+      "bestTime": "Evening snack"
+    },
+    {
+      "id": "buttermilk",
+      "name": "Masala Buttermilk",
+      "emoji": "🥛",
+      "price": 35,
+      "image": "/static/img/foods/buttermilk.jpg",
+      "category": "Snacks",
+      "serving": "1 glass (200 ml)",
+      "veg": true,
+      "budget": true,
+      "allergens": [
+        "Milk"
+      ],
+      "warnings": "",
+      "kcal": 80,
+      "protein": 6.6,
+      "carbs": 9.6,
+      "fat": 2,
+      "sat": 1.2,
+      "fibre": 0,
+      "sugar": 9.6,
+      "micros": {
+        "Calcium": "230 mg",
+        "Vitamin B12": "0.6 mcg"
+      },
+      "ingredients": [
+        "Curd - 100 g",
+        "Water - 100 ml",
+        "Roasted cumin, salt, coriander"
+      ],
+      "prep": [
+        "Whisk curd with water until smooth.",
+        "Add cumin, salt and coriander."
+      ],
+      "benefits": [
+        "Hydrating",
+        "Good after meals"
+      ],
+      "bestTime": "Afternoon snack"
+    },
+    {
+      "id": "fruit-yogurt",
+      "name": "Fruit Yogurt",
+      "emoji": "🍓",
+      "price": 80,
+      "image": "/static/img/foods/fruit-yogurt.jpg",
+      "category": "Snacks",
+      "serving": "150 g cup",
+      "veg": true,
+      "budget": false,
+      "allergens": [
+        "Milk"
+      ],
+      "warnings": "Flavoured yogurt can have added sugar. Plain yogurt with fresh fruit is a lower-sugar choice.",
+      "kcal": 180,
+      "protein": 6,
+      "carbs": 26,
+      "fat": 6,
+      "sat": 3.6,
+      "fibre": 1,
+      "sugar": 22,
+      "micros": {
+        "Calcium": "190 mg"
+      },
+      "ingredients": [
+        "Fruit yogurt - 150 g",
+        "Optional: fresh fruit"
+      ],
+      "prep": [
+        "Serve chilled."
+      ],
+      "benefits": [
+        "Sweet protein snack",
+        "Good calcium source"
+      ],
+      "bestTime": "Snack"
+    },
+    {
+      "id": "snack-boiled-eggs",
+      "name": "Boiled Eggs (2)",
+      "emoji": "🥚",
+      "price": 40,
+      "image": "/static/img/foods/snack-boiled-eggs.jpg",
+      "category": "Snacks",
+      "serving": "2 whole eggs",
+      "veg": false,
+      "budget": true,
+      "allergens": [
+        "Egg"
+      ],
+      "warnings": "",
+      "kcal": 144,
+      "protein": 12.6,
+      "carbs": 1.1,
+      "fat": 10,
+      "sat": 3.1,
+      "fibre": 0,
+      "sugar": 0.6,
+      "micros": {
+        "Vitamin B12": "1.1 mcg",
+        "Choline": "290 mg",
+        "Selenium": "30 mcg"
+      },
+      "ingredients": [
+        "Eggs - 2",
+        "Salt and pepper"
+      ],
+      "prep": [
+        "Boil for 8-10 minutes, cool, peel and season."
+      ],
+      "benefits": [
+        "Very filling protein snack",
+        "No added sugar"
+      ],
+      "bestTime": "Snack or breakfast"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.freebuff/
+.cloud-attachments/
+food pictures/
