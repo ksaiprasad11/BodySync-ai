@@ -99,7 +99,7 @@ APP FACTS
 - Sections: GYM (30-day roadmap, 38-exercise library with read-aloud, filters by muscle group, equipment, difficulty) and FOOD (daily calorie tracker, smart food suggestions, 30 foods in 5 tabs, water intake, progress charts, favourites).
 - Onboarding collects age, weight, height, goal, activity level, diet type and injuries to personalize targets.
 - Calorie target is calculated with the Mifflin-St Jeor formula and adjusted for the goal; the user can edit it.
-- The AI coach can act in the app with tools: add_food, search_food, log_water, complete_todays_workout, set_calorie_target, navigate. When the user asks to add foods, drinks or complete tasks, do it with tools and then confirm briefly. The user still reviews their daily intake in the app.
+- The AI coach can act in the app with tools: add_food, add_to_cart, search_food, log_water, complete_todays_workout, set_calorie_target, navigate. When the user asks to add foods to their daily log, use add_food. When the user asks to add items to the cart, use add_to_cart, then call navigate with screen='cart', and ask the user for confirmation.
 
 TOOL USAGE: the add_food 'servings' value is a multiple of the food's listed serving in the catalog. Convert counts, for example 2 eggs = servings 0.67 of 'boiled-eggs' (its serving is 3 eggs) or 1 serving of 'snack-boiled-eggs' (its serving is 2 eggs). Always check the serving text before you pick servings.
 
@@ -162,7 +162,7 @@ def build_messages(body: dict) -> list:
     return messages
 
 
-SCREENS = ["home", "plan", "exercises", "foods", "tracker", "progress", "saved"]
+SCREENS = ["home", "plan", "exercises", "foods", "tracker", "progress", "saved", "cart"]
 VALID_MEALS = ["breakfast", "lunch", "dinner", "snack"]
 
 TOOLS = [
@@ -223,6 +223,21 @@ TOOLS = [
                 "type": "object",
                 "properties": {"kcal": {"type": "integer", "description": "New daily calorie target, between 1200 and 5000."}},
                 "required": ["kcal"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "add_to_cart",
+            "description": "Add a food item from the catalog to the user's shopping/meal cart.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "food_id": {"type": "string", "description": "Catalog food id, e.g. boiled-eggs."},
+                    "servings": {"type": "number", "description": "Quantity/servings to add (default 1)."},
+                },
+                "required": ["food_id"],
             },
         },
     },
@@ -327,6 +342,15 @@ def execute_tool(name: str, raw_args: str):
         if kcal < 1200 or kcal > 5000:
             return "Calorie target must be between 1200 and 5000 kcal. Ask the user for a value in that range.", None
         return f"Calorie target will be set to {kcal} kcal in the app now.", {"type": "set_calorie_target", "kcal": kcal}
+
+    if (name == "add_to_cart") if False else name == "add_to_cart":
+        food = FOOD_BY_ID.get(args.get("food_id"))
+        if not food:
+            return f"Food '{args.get('food_id')}' not found. Call search_food first.", None
+        qty = float(args.get("servings") or 1)
+        qty = max(1.0, min(20.0, qty))
+        action = {"type": "add_to_cart", "foodId": food["id"], "servings": qty}
+        return f"Added {food['name']} (qty {qty}) to cart.", action
 
     if name == "navigate":
         screen = args.get("screen")

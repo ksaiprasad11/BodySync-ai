@@ -1056,14 +1056,14 @@ a { color: inherit; text-decoration: none; }
 .coach-input .send-btn[disabled] { opacity: 0.4; }
 .coach-note { text-align: center; font-size: 10.5px; color: var(--muted-2); padding: 0 18px calc(10px + env(safe-area-inset-bottom)); line-height: 1.4; }
 .voice-rec-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--red); margin-right: 6px; vertical-align: middle; animation: blink 1s infinite; }
-.voice-stage { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 18px 28px 8px; text-align: center; overflow-y: auto; }
+.voice-stage { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 14px; padding: 14px 24px 12px; text-align: center; overflow: hidden; }
 .voice-orb { position: relative; width: 148px; height: 148px; flex: 0 0 148px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #3b3b3b, #191919 70%); border: 1px solid var(--line-strong); display: grid; place-items: center; font-size: 64px; transition: box-shadow 0.25s ease, border-color 0.25s ease; }
 .voice-orb.live { border-color: rgba(198, 241, 60, 0.55); box-shadow: 0 0 0 10px rgba(198, 241, 60, 0.08), 0 0 60px rgba(198, 241, 60, 0.22); }
 .voice-orb.live::after { content: ''; position: absolute; inset: -14px; border-radius: 50%; border: 1px solid rgba(198, 241, 60, 0.35); animation: pulse 1.6s ease-out infinite; }
 @keyframes pulse { 0% { transform: scale(0.92); opacity: 0.9; } 100% { transform: scale(1.18); opacity: 0; } }
 .voice-status { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
 .voice-status small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 5px; line-height: 1.45; }
-.voice-transcript { font-size: 13.5px; color: #d9d9d4; line-height: 1.55; min-height: 40px; max-width: 320px; }
+.voice-transcript { flex: 1; min-height: 40px; width: 100%; max-width: 320px; overflow-y: auto; font-size: 13.5px; color: #d9d9d4; line-height: 1.55; padding: 4px 0; }
 .mic-big { width: 78px; height: 78px; border-radius: 50%; background: var(--lime); color: var(--lime-ink); display: grid; place-items: center; box-shadow: 0 14px 34px rgba(140, 180, 20, 0.3); transition: transform 0.16s ease, background 0.2s ease; }
 .mic-big svg { width: 30px; height: 30px; }
 .mic-big:active { transform: scale(0.94); }
@@ -2950,6 +2950,14 @@ function applyAction(action) {
   if (!action) return '';
   const data = getData();
   try {
+    if (action.type === 'add_to_cart') {
+      const food = data.foodById[action.foodId];
+      if (!food) return '';
+      const qty = Number(action.servings) || 1;
+      store.addToCart(food, { qty });
+      toast(`Added ${food.name} to cart`);
+      return `Added ${food.name}${qty !== 1 ? ` × ${qty}` : ''} to cart`;
+    }
     if (action.type === 'add_food') {
       const food = data.foodById[action.foodId];
       if (!food) return '';
