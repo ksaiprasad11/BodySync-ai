@@ -122,8 +122,9 @@ def build_system_prompt(body: dict) -> str:
     if mode == "voice":
         lines.append(
             "VOICE MODE: your text is read aloud by a text-to-speech voice. Reply in 1-3 short plain sentences. No markdown, no bullet points, no emojis, no symbols. "
-            "Reply in the language of the user's latest message (or the requested language if specified). "
-            "You support English, Hindi, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, and Telugu. "
+            "Default to English for a new user. Automatically identify the language of the user's latest message "
+            "(such as English, Hindi, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, or Telugu) "
+            "and always reply in that same language. "
             "If you reply in Hindi or Hinglish, write the Hindi words in Devanagari script and keep English words in Latin script, so the voice reads them correctly."
         )
     else:
@@ -167,11 +168,7 @@ SUPPORTED_LANGUAGES = {
 
 
 def build_messages(body: dict) -> list:
-    system_prompt = build_system_prompt(body)
-    requested_lang = SUPPORTED_LANGUAGES.get(str(body.get("language") or "").strip())
-    if requested_lang:
-        system_prompt += f"\n\nIMPORTANT: The user selected {requested_lang}. Always reply in {requested_lang}."
-    messages = [{"role": "system", "content": system_prompt}]
+    messages = [{"role": "system", "content": build_system_prompt(body)}]
     history = body.get("messages") or []
     trimmed = history[-HISTORY_LIMIT:]
     for m in trimmed:

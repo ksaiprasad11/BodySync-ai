@@ -1179,20 +1179,7 @@ select.input { appearance: none; background-image: url("data:image/svg+xml,%3Csv
       <div class="coach-head">
         <button class="circle-btn dark sm" id="coachClose" aria-label="Close coach"><span data-icon="back"></span></button>
         <div class="coach-title"><b>AI Coach</b><span>Powered by Sarvam.ai</span></div>
-        <select id="coachLang" aria-label="Coach language" style="background:#242424;color:#f5f5f2;border:1px solid rgba(255,255,255,0.14);border-radius:999px;padding:6px 10px;font-size:12px;font-weight:500;max-width:110px;">
-          <option value="auto">Auto</option>
-          <option value="en-IN">English</option>
-          <option value="hi-IN">Hindi</option>
-          <option value="bn-IN">Bengali</option>
-          <option value="gu-IN">Gujarati</option>
-          <option value="kn-IN">Kannada</option>
-          <option value="ml-IN">Malayalam</option>
-          <option value="mr-IN">Marathi</option>
-          <option value="or-IN">Odia</option>
-          <option value="pa-IN">Punjabi</option>
-          <option value="ta-IN">Tamil</option>
-          <option value="te-IN">Telugu</option>
-        </select>
+        <span style="width:44px;flex:0 0 44px"></span>
       </div>
       <div class="coach-mode" role="tablist" aria-label="Coach mode">
         <button id="modeChat" class="active" role="tab"><span data-icon="chat"></span> Chat</button>
@@ -2896,7 +2883,6 @@ async function streamChat(history, mode, onText) {
       profile: state.profile,
       context: buildContext(),
       mode,
-      language: document.getElementById('coachLang')?.value || 'auto',
     }),
   });
   if (!res.ok || !res.body) throw new Error(`Server error ${res.status}`);
