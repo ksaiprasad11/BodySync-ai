@@ -5541,7 +5541,7 @@ const topRendered = (name) => ['home', 'plan', 'exercises', 'exercises', 'foods'
 function navButtons() {
   document.querySelectorAll('[data-nav]').forEach((b) => b.addEventListener('click', () => navigate(b.dataset.nav)));
   document.getElementById('navPlus').addEventListener('click', openQuickActions);
-  document.getElementById('fabChat').addEventListener('click', () => openCoach('chat'));
+  document.getElementById('fabChat').addEventListener('click', () => openCoach('voice'));
 }
 
 // The chat button is a small round face. Its eyes move, blink and squint at
