@@ -1179,7 +1179,20 @@ select.input { appearance: none; background-image: url("data:image/svg+xml,%3Csv
       <div class="coach-head">
         <button class="circle-btn dark sm" id="coachClose" aria-label="Close coach"><span data-icon="back"></span></button>
         <div class="coach-title"><b>AI Coach</b><span>Powered by Sarvam.ai</span></div>
-        <span style="width:44px;flex:0 0 44px"></span>
+        <select id="coachLang" aria-label="Coach language" style="background:#242424;color:#f5f5f2;border:1px solid rgba(255,255,255,0.14);border-radius:999px;padding:6px 10px;font-size:12px;font-weight:500;max-width:110px;">
+          <option value="auto">Auto</option>
+          <option value="en-IN">English</option>
+          <option value="hi-IN">Hindi</option>
+          <option value="bn-IN">Bengali</option>
+          <option value="gu-IN">Gujarati</option>
+          <option value="kn-IN">Kannada</option>
+          <option value="ml-IN">Malayalam</option>
+          <option value="mr-IN">Marathi</option>
+          <option value="or-IN">Odia</option>
+          <option value="pa-IN">Punjabi</option>
+          <option value="ta-IN">Tamil</option>
+          <option value="te-IN">Telugu</option>
+        </select>
       </div>
       <div class="coach-mode" role="tablist" aria-label="Coach mode">
         <button id="modeChat" class="active" role="tab"><span data-icon="chat"></span> Chat</button>
@@ -1467,7 +1480,16 @@ if (typeof window !== 'undefined') {
 }
 
 function detectLang(text) {
-  return /[\u0900-\u097F]/.test(text) ? 'hi-IN' : 'en-IN';
+  if (/[\u0900-\u097F]/.test(text)) return 'hi-IN';
+  if (/[\u0980-\u09FF]/.test(text)) return 'bn-IN';
+  if (/[\u0A00-\u0A7F]/.test(text)) return 'pa-IN';
+  if (/[\u0A80-\u0AFF]/.test(text)) return 'gu-IN';
+  if (/[\u0B00-\u0B7F]/.test(text)) return 'or-IN';
+  if (/[\u0B80-\u0BFF]/.test(text)) return 'ta-IN';
+  if (/[\u0C00-\u0C7F]/.test(text)) return 'te-IN';
+  if (/[\u0C80-\u0CFF]/.test(text)) return 'kn-IN';
+  if (/[\u0D00-\u0D7F]/.test(text)) return 'ml-IN';
+  return 'en-IN';
 }
 
 function isSupported() {
@@ -2874,6 +2896,7 @@ async function streamChat(history, mode, onText) {
       profile: state.profile,
       context: buildContext(),
       mode,
+      language: document.getElementById('coachLang')?.value || 'auto',
     }),
   });
   if (!res.ok || !res.body) throw new Error(`Server error ${res.status}`);

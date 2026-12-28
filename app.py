@@ -122,7 +122,8 @@ def build_system_prompt(body: dict) -> str:
     if mode == "voice":
         lines.append(
             "VOICE MODE: your text is read aloud by a text-to-speech voice. Reply in 1-3 short plain sentences. No markdown, no bullet points, no emojis, no symbols. "
-            "Reply in the language of the user's latest message: English for English, Hindi or Hinglish for Hindi or Hinglish. "
+            "Reply in the language of the user's latest message (or the requested language if specified). "
+            "You support English, Hindi, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, and Telugu. "
             "If you reply in Hindi or Hinglish, write the Hindi words in Devanagari script and keep English words in Latin script, so the voice reads them correctly."
         )
     else:
@@ -150,8 +151,27 @@ def build_system_prompt(body: dict) -> str:
     return "\n".join(lines)
 
 
+SUPPORTED_LANGUAGES = {
+    "en-IN": "English",
+    "hi-IN": "Hindi",
+    "bn-IN": "Bengali",
+    "gu-IN": "Gujarati",
+    "kn-IN": "Kannada",
+    "ml-IN": "Malayalam",
+    "mr-IN": "Marathi",
+    "or-IN": "Odia",
+    "pa-IN": "Punjabi",
+    "ta-IN": "Tamil",
+    "te-IN": "Telugu",
+}
+
+
 def build_messages(body: dict) -> list:
-    messages = [{"role": "system", "content": build_system_prompt(body)}]
+    system_prompt = build_system_prompt(body)
+    requested_lang = SUPPORTED_LANGUAGES.get(str(body.get("language") or "").strip())
+    if requested_lang:
+        system_prompt += f"\n\nIMPORTANT: The user selected {requested_lang}. Always reply in {requested_lang}."
+    messages = [{"role": "system", "content": system_prompt}]
     history = body.get("messages") or []
     trimmed = history[-HISTORY_LIMIT:]
     for m in trimmed:
@@ -484,7 +504,14 @@ def tts(body: TtsBody, request: Request):
     ip = request.client.host if request.client else "local"
     if not rate_ok("tts:" + ip, RATE_LIMIT_TTS):
         return JSONResponse({"error": "Too many voice requests. Wait a minute."}, status_code=429)
-    if DEVANAGARI_RE.search(text):
+    req_lang = (body.lang or "").strip()
+    if req_lang in SUPPORTED_LANGUAGES:
+        lang = req_lang
+        if lang == "hi-IN" and not DEVANAGARI_RE.search(text) and looks_hinglish(text):
+            hindi = transliterate_to_hindi(text)
+            if hindi:
+                text = hindi
+    elif DEVANAGARI_RE.search(text):
         lang = "hi-IN"
     elif looks_hinglish(text):
         hindi = transliterate_to_hindi(text)
