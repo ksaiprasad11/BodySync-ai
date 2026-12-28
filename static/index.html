@@ -13,13 +13,13 @@
   <style>
 /* ============ BodySync - design system ============ */
 :root {
-  --bg: #090909;
-  --shell: #141414;
-  --surface: #1d1d1d;
-  --surface-2: #252525;
-  --surface-3: #333333;
-  --line: rgba(255, 255, 255, 0.07);
-  --line-strong: rgba(255, 255, 255, 0.13);
+  --bg: #040405;
+  --shell: #0a0a0c;
+  --surface: rgba(24, 24, 28, 0.58);
+  --surface-2: rgba(34, 34, 40, 0.65);
+  --surface-3: #2a2a30;
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.18);
   --text: #f6f6f3;
   --muted: #9d9d98;
   --muted-2: #77776f;
@@ -959,6 +959,20 @@ a { color: inherit; text-decoration: none; }
 .day-actions { display: flex; gap: 8px; }
 .day-actions .pill-btn { flex: 1; height: 42px; }
 .plan-progress { display: flex; align-items: center; gap: 14px; margin-top: 16px; padding: 16px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
+.plan-progress, .card, .stat-card, .meal-card, .food-tile, .ex-card, .cart-summary, .day-card, .feature-card {
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+.seg-toggle .seg, .coach-mode button, .chip, .tab-btn, .nav-btn {
+  transition: background-color 0.26s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.26s ease, box-shadow 0.26s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.seg-toggle .seg:active, .coach-mode button:active, .chip:active, .tab-btn:active, .nav-btn:active {
+  transform: scale(0.96);
+}
+@media (prefers-reduced-motion: reduce) {
+  .seg-toggle .seg, .coach-mode button, .chip, .tab-btn, .nav-btn { transition: none !important; transform: none !important; }
+}
 .plan-progress .big-ring { width: 64px; height: 64px; flex: 0 0 64px; transform: rotate(-90deg); }
 .plan-progress .big-ring circle { fill: none; stroke-width: 5; }
 .plan-progress .big-ring .track { stroke: #333; }
@@ -1020,6 +1034,19 @@ a { color: inherit; text-decoration: none; }
   transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .coach.open { transform: translateY(0); }
+.coach { transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease; }
+#fabChat, .mic-big, .coach-mode button, #coachClose { touch-action: manipulation; }
+.coach.open .voice-orb { animation: voiceSettle 0.36s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.coach.open .voice-status { animation: voiceSettle 0.36s 0.05s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.coach.open .voice-transcript { animation: voiceSettle 0.36s 0.1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.coach.open .voice-mic-row { animation: voiceSettle 0.36s 0.14s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes voiceSettle { from { opacity: 0; transform: translateY(10px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .coach, .voice-orb, .voice-orb.live::after, .coach.open .voice-orb, .coach.open .voice-status, .coach.open .voice-transcript, .coach.open .voice-mic-row {
+    transition: none !important;
+    animation: none !important;
+  }
+}
 .coach-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 18px 18px 12px; }
 .coach-head .coach-title { flex: 1; text-align: center; }
 .coach-head .coach-title b { display: block; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
@@ -1060,6 +1087,13 @@ a { color: inherit; text-decoration: none; }
 .voice-orb { position: relative; width: 148px; height: 148px; flex: 0 0 148px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #3b3b3b, #191919 70%); border: 1px solid var(--line-strong); display: grid; place-items: center; font-size: 64px; transition: box-shadow 0.25s ease, border-color 0.25s ease; }
 .voice-orb.live { border-color: rgba(198, 241, 60, 0.55); box-shadow: 0 0 0 10px rgba(198, 241, 60, 0.08), 0 0 60px rgba(198, 241, 60, 0.22); }
 .voice-orb.live::after { content: ''; position: absolute; inset: -14px; border-radius: 50%; border: 1px solid rgba(198, 241, 60, 0.35); animation: pulse 1.6s ease-out infinite; }
+.voice-bars { display: inline-flex; align-items: center; gap: 6px; height: 48px; }
+.voice-bars i { display: block; width: 8px; height: 18px; border-radius: 999px; background: var(--lime); animation: barWave 0.9s ease-in-out infinite; }
+.voice-bars i:nth-child(2) { animation-delay: 0.15s; height: 34px; }
+.voice-bars i:nth-child(3) { animation-delay: 0.3s; height: 42px; }
+.voice-bars i:nth-child(4) { animation-delay: 0.45s; height: 24px; }
+@keyframes barWave { 0%, 100% { transform: scaleY(0.45); opacity: 0.7; } 50% { transform: scaleY(1); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .voice-bars i { animation: none !important; transform: scaleY(0.8); } }
 @keyframes pulse { 0% { transform: scale(0.92); opacity: 0.9; } 100% { transform: scale(1.18); opacity: 0; } }
 .voice-status { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
 .voice-status small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 5px; line-height: 1.45; }
@@ -3037,7 +3071,7 @@ function renderVoice() {
   const orbLive = coach.listening || coach.speaking || coach.voiceBusy;
 
   els.voiceStage.innerHTML = `
-    <div class="voice-orb ${orbLive ? 'live' : ''}" aria-hidden="true">${coach.speaking ? '🗣️' : '🎙️'}</div>
+    <div class="voice-orb ${orbLive ? 'live' : ''}" aria-hidden="true">${coach.speaking ? '<span class="voice-bars"><i></i><i></i><i></i><i></i></span>' : '🎙️'}</div>
     <div class="voice-status" id="voiceStatus">${status}<small>${sub}</small></div>
     <div class="voice-transcript" id="voiceLog">
       ${coach.voiceLog.slice(-3).map((m) => `<div style="margin-bottom:6px;color:${m.who === 'user' ? 'var(--lime)' : '#d9d9d4'}">${m.who === 'user' ? '<b>You:</b> ' : '<b>Coach:</b> '}${esc(m.text)}</div>`).join('') || '<span style="color:var(--muted-2)">Your conversation will appear here.</span>'}
@@ -5542,6 +5576,12 @@ function navButtons() {
   document.querySelectorAll('[data-nav]').forEach((b) => b.addEventListener('click', () => navigate(b.dataset.nav)));
   document.getElementById('navPlus').addEventListener('click', openQuickActions);
   document.getElementById('fabChat').addEventListener('click', () => openCoach('voice'));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isCoachOpen()) {
+      closeCoach();
+      document.getElementById('fabChat')?.focus();
+    }
+  });
 }
 
 // The chat button is a small round face. Its eyes move, blink and squint at

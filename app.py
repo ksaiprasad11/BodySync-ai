@@ -125,6 +125,10 @@ def build_system_prompt(body: dict) -> str:
             "Default to English for a new user. Automatically identify the language of the user's latest message "
             "(such as English, Hindi, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, or Telugu) "
             "and always reply in that same language. "
+            "STRICT SCOPE: You MUST ONLY answer questions about gym workouts, exercises, body posture/form, "
+            "gym food, nutrition, meal/calorie details, and BodySync app actions. "
+            "If the user asks about anything outside these topics (such as coding, general knowledge, news, math, or entertainment), "
+            "politely refuse in 1 short sentence and invite them to ask about workouts, body posture, or food/nutrition instead. "
             "If you reply in Hindi or Hinglish, write the Hindi words in Devanagari script and keep English words in Latin script, so the voice reads them correctly."
         )
     else:
